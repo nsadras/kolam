@@ -1,7 +1,7 @@
 [project]
 name = "kolam"
 version = "0.1.0"
-description = "Add your description here"
+description = "An ambient art display inspired by a private wardrobe"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = ["flask>=3.1,<4", "httpx>=0.28,<1", "pillow>=11,<13", "waitress>=3,<4"]

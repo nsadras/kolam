@@ -1,0 +1,28 @@
+name: kolam
+include:
+  - path:
+      - vendor/wardrowbe/docker-compose.yml
+      - compose.wardrowbe.yaml
+services:
+  kolam:
+    build: .
+    environment:
+      WARDROWBE_URL: http://backend:8000
+      WARDROWBE_EMAIL: ${WARDROWBE_EMAIL:-kolam@example.com}
+      COMFY_URL: ${COMFY_URL:-}
+      REFRESH_SECONDS: ${REFRESH_SECONDS:-86400}
+      DATA_DIR: /data
+      RENDERER_DIR: /renderer
+    volumes:
+      - compositions:/data
+      - ./data:/renderer:ro
+    ports:
+      - "${DISPLAY_BIND:-127.0.0.1}:8787:8787"
+    extra_hosts:
+      - host.docker.internal:host-gateway
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  compositions:

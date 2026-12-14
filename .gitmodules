@@ -1,0 +1,3 @@
+[submodule "vendor/wardrowbe"]
+	path = vendor/wardrowbe
+	url = https://github.com/Anyesh/wardrowbe.git

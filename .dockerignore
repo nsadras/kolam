@@ -1,0 +1,9 @@
+**
+!pyproject.toml
+!uv.lock
+!main.py
+!wardrobe.py
+!artwork.py
+!display/
+!display/**
+!comfy.py
