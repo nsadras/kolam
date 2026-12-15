@@ -2,6 +2,8 @@
 
 Kolam turns an outfit from one Wardrowbe wardrobe into a fullscreen art print. The palette comes from the garment photos. When the selected image renderer is unavailable, Kolam makes a photo collage. If Wardrowbe is unavailable, the display keeps the last completed piece.
 
+![Watercolor of a checked shirt, dark trousers, and black shoes arranged on a wooden chair, with a centered stroke of their colors beneath the painting.](docs/images/wardrobe-watercolor.jpg)
+
 ## Run locally
 
 Use Docker Compose 2.24.4 or newer and an OpenAI-compatible local text/vision service reachable from Docker. The example uses Ollama with `gemma4:e2b`. Set `AI_BASE_URL`, `AI_TEXT_MODEL`, and `AI_VISION_MODEL` in `.env` to match your installation.
